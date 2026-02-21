@@ -1,0 +1,121 @@
+.testi {
+    padding: 7rem 0;
+    background: var(--color-darker);
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.7s ease;
+}
+
+.testi--visible {
+    opacity: 1;
+}
+
+.testi__bg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 50%, rgba(232, 165, 60, 0.08) 0%, transparent 70%);
+}
+
+.testi__stars {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.testi__star {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.testi__inner {
+    display: flex;
+    justify-content: center;
+}
+
+.testi__quote-area {
+    max-width: 720px;
+    text-align: center;
+    position: relative;
+}
+
+.testi__mark {
+    font-family: var(--font-serif);
+    font-size: 8rem;
+    color: rgba(232, 165, 60, 0.2);
+    line-height: 0.5;
+    margin-bottom: 1.5rem;
+}
+
+.testi__quote {
+    font-family: var(--font-serif);
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.92);
+    line-height: 1.55;
+    margin-bottom: 2.5rem;
+    animation: fadeUp 0.5s ease both;
+}
+
+.testi__author {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.testi__avatar {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    overflow: hidden;
+    padding: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    flex-shrink: 0;
+}
+
+.testi__avatar svg {
+    width: 100%;
+    height: 100%;
+}
+
+.testi__author-name {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #fff;
+}
+
+.testi__author-role {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 2px;
+}
+
+.testi__dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.testi__dot-btn {
+    width: 28px;
+    height: 6px;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.testi__dot-btn--active {
+    background: var(--color-amber);
+    width: 40px;
+}
+
+.testi__dot-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+}

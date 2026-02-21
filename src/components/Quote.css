@@ -1,0 +1,135 @@
+.quote {
+    padding: 6rem 0;
+    background: var(--color-cream-dark);
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.7s ease;
+}
+
+.quote--visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.quote__inner {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 5rem;
+    align-items: center;
+}
+
+.quote__person {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+}
+
+.quote__avatar {
+    width: 140px;
+    height: 140px;
+    background: linear-gradient(135deg, var(--color-sage-dark), var(--color-olive));
+    border-radius: 50%;
+    overflow: hidden;
+    padding: 1rem;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.15);
+    border: 4px solid #fff;
+}
+
+.quote__avatar svg {
+    width: 100%;
+    height: 100%;
+}
+
+.quote__author-name {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--color-dark);
+}
+
+.quote__author-role {
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: 2px;
+}
+
+.quote__text-side {
+    position: relative;
+}
+
+.quote__mark {
+    font-family: var(--font-serif);
+    font-size: 8rem;
+    color: var(--color-sage);
+    opacity: 0.3;
+    line-height: 0.6;
+    margin-bottom: 1rem;
+    position: absolute;
+    top: -1rem;
+    left: -1rem;
+}
+
+.quote__text {
+    font-family: var(--font-serif);
+    font-size: clamp(1.4rem, 2.5vw, 2rem);
+    font-style: italic;
+    color: var(--color-dark);
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.quote__line {
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(135deg, var(--color-amber), var(--color-rust));
+    border-radius: 2px;
+    margin-bottom: 1.25rem;
+    margin-left: 1.5rem;
+}
+
+.quote__footnote {
+    font-size: 0.9rem;
+    color: #888;
+    line-height: 1.65;
+    padding-left: 1.5rem;
+    max-width: 520px;
+}
+
+.quote__dots {
+    position: absolute;
+    bottom: 2rem;
+    right: 3rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.quote__dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--color-sage);
+    opacity: 0.35;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@media (max-width: 768px) {
+    .quote__inner {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .quote__text-side {
+        margin-top: 1rem;
+    }
+
+    .quote__mark {
+        font-size: 5rem;
+    }
+}
